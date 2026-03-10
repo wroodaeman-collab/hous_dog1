@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - لوفينغ هومز</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://img.icons8.com/color/96/dog.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="https://img.icons8.com/color/48/dog.png" alt="لوفينغ هومز">
+                    <span>لوفينغ هومز</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="gallery.html">معرض الصور</a></li>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="team.html">فريق العمل</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>اتصل بنا</h1>
+                <p>نحن هنا للإجابة على جميع استفساراتك</p>
+            </div>
+        </section>
+
+        <section class="contact-main">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form-section">
+                        <h2>أرسل لنا رسالة</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">رقم الهاتف *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">الموضوع *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">اختر الموضوع</option>
+                                    <option value="booking">حجز</option>
+                                    <option value="inquiry">استفسار عام</option>
+                                    <option value="custom-package">باقة مخصصة</option>
+                                    <option value="complaint">شكوى</option>
+                                    <option value="feedback">ملاحظات</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="dog-name">اسم الكلب</label>
+                                <input type="text" id="dog-name" name="dog-name">
+                            </div>
+                            <div class="form-group">
+                                <label for="dog-breed">سلالة الكلب</label>
+                                <input type="text" id="dog-breed" name="dog-breed">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">الرسالة *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="preferred-contact">طريقة التواصل المفضلة</label>
+                                <div class="checkbox-group">
+                                    <label><input type="checkbox" name="contact-method" value="email"> البريد الإلكتروني</label>
+                                    <label><input type="checkbox" name="contact-method" value="phone"> الهاتف</label>
+                                    <label><input type="checkbox" name="contact-method" value="whatsapp"> واتساب</label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-primary">إرسال الرسالة</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info-section">
+                        <div class="contact-info-card">
+                            <h3>معلومات التواصل</h3>
+                            <div class="info-item">
+                                <img src="https://img.icons8.com/color/32/marker.png" alt="العنوان">
+                                <div>
+                                    <h4>العنوان</h4>
+                                    <p>لوفينغ هومز<br>هونغ كونغ<br>منطقة كولون</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <img src="https://img.icons8.com/color/32/phone.png" alt="الهاتف">
+                                <div>
+                                    <h4>الهاتف</h4>
+                                    <p>+852 1234 5678<br>+852 8765 4321</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <img src="https://img.icons8.com/color/32/email.png" alt="البريد">
+                                <div>
+                                    <h4>البريد الإلكتروني</h4>
+                                    <p>info@lovinghomes.hk<br>booking@lovinghomes.hk</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <img src="https://img.icons8.com/color/32/clock.png" alt="ساعات العمل">
+                                <div>
+                                    <h4>ساعات العمل</h4>
+                                    <p>الأحد - الخميس: 8:00 ص - 8:00 م<br>الجمعة - السبت: 8:00 ص - 10:00 م<br>خدمات الطوارئ: 24/7</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-card">
+                            <h3>تابعنا على</h3>
+                            <div class="social-links-large">
+                                <a href="#" class="social-link">
+                                    <img src="https://img.icons8.com/color/48/facebook.png" alt="فيسبوك">
+                                    <span>فيسبوك</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <img src="https://img.icons8.com/color/48/instagram.png" alt="انستغرام">
+                                    <span>انستغرام</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <img src="https://img.icons8.com/color/48/whatsapp.png" alt="واتساب">
+                                    <span>واتساب</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <img src="https://img.icons8.com/color/48/youtube.png" alt="يوتيوب">
+                                    <span>يوتيوب</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container">
+                <h2>موقعنا</h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.896!2d114.1694!3d22.3193!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDE5JzE5LjQiTiAxMTTCsDEwJzE3LjgiRQ!5e0!3m2!1sen!2shk!4v1234567890"
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="map-info">
+                    <h3>كيفية الوصول إلينا</h3>
+                    <div class="transport-options">
+                        <div class="transport-item">
+                            <img src="https://img.icons8.com/color/32/train.png" alt="القطار">
+                            <div>
+                                <h4>القطار (MTR)</h4>
+                                <p>محطة Yau Ma Tei - الخروج A2 - 5 دقائق مشياً</p>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <img src="https://img.icons8.com/color/32/bus.png" alt="الحافلة">
+                            <div>
+                                <h4>الحافلة</h4>
+                                <p>خطوط 1, 2, 6 - محطة Loving Homes</p>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <img src="https://img.icons8.com/color/32/car.png" alt="السيارة">
+                            <div>
+                                <h4>السيارة</h4>
+                                <p>مواقف مجانية متوفرة للعملاء</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2>الأسئلة الشائعة</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>كيف يمكنني حجز مكان لكلبي؟</h3>
+                        <p>يمكنك حجز مكان عبر الاتصال بنا أو ملء نموذج الحجز في الموقع. نوصي بالحجز المسبق خاصة في مواسم الأعياد والعطلات.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>ما هي المتطلبات الصحية المطلوبة؟</h3>
+                        <p>يجب أن تكون جميع اللقاحات محدثة، ويجب تقديم شهادة صحية حديثة. كما نطلب شهادة خلو من الطفيليات.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>هل يمكنني زيارة كلبي خلال إقامته؟</h3>
+                        <p>نعم، نرحب بالزيارات في أي وقت خلال ساعات العمل. يمكننا أيضاً إرسال تحديثات وصور يومية عبر الواتساب.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>ماذا يحدث في حالة الطوارئ الطبية؟</h3>
+                        <p>لدينا طبيب بيطري متوفر على مدار 24 ساعة، وسنتواصل معك فوراً في حالة أي طارئ صحي.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>هل تقدمون طعاماً خاصاً؟</h3>
+                        <p>نعم، نقدم طعاماً عالي الجودة. كما يمكنكم إحضار طعام كلبكم الخاص إذا كان لديه نظام غذائي خاص.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>كيف تتعاملون مع الكلاب العدوانية؟</h3>
+                        <p>نقوم بتقييم سلوك كل كلب عند الوصول، ونفصل الكلاب حسب الحجم والسلوك لضمان بيئة آمنة للجميع.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="notification" id="notification">
+        <div class="notification-content">
+            <img src="https://img.icons8.com/color/32/checked.png" alt="✓">
+            <p>تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>لوفينغ هومز</h3>
+                    <p>فندق الكلاب الفاخر في هونغ كونغ</p>
+                    <div class="social-links">
+                        <a href="#"><img src="https://img.icons8.com/color/24/facebook.png" alt="فيسبوك"></a>
+                        <a href="#"><img src="https://img.icons8.com/color/24/instagram.png" alt="انستغرام"></a>
+                        <a href="#"><img src="https://img.icons8.com/color/24/whatsapp.png" alt="واتساب"></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="gallery.html">معرض الصور</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <p>📍 هونغ كونغ</p>
+                    <p>📞 +852 1234 5678</p>
+                    <p>📧 info@lovinghomes.hk</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 لوفينغ هومز. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
